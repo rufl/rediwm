@@ -121,7 +121,7 @@ pub const Shell = struct {
     client_height: i32,
 };
 
-pub const settings_title: [:0]const u8 = "RediWM Settings";
+pub const settings_title: [:0]const u8 = "Settings";
 pub const settings_app_id: [:0]const u8 = "rediwm-settings";
 pub const welcome_app_id: [:0]const u8 = "rediwm-welcome";
 

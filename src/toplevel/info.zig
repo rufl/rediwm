@@ -90,7 +90,7 @@ pub fn titlePtr(toplevel: *const Toplevel) ?[*:0]const u8 {
         .xdg => |*adapter| adapter.xdg_toplevel.title,
         .xwayland => |*adapter| adapter.xsurface.title,
         .placeholder => |*placeholder| placeholder.name.ptr,
-        .shell => |shell| if (shell.welcome) @import("i18n").trZ("Welcome to RediWM").ptr else @import("i18n").trZ("RediWM Settings").ptr,
+        .shell => |shell| if (shell.welcome) @import("i18n").trZ("Welcome to RediWM").ptr else @import("i18n").trZ("Settings").ptr,
     };
 }
 

@@ -7553,10 +7553,6 @@ msgstr "Файлы"
 msgid "Loading applications…"
 msgstr "Загрузка приложений…"
 
-#: src/toplevel/info.zig
-msgid "RediWM Settings"
-msgstr "Настройки RediWM"
-
 #: src/start_menu/search.zig
 msgid "Scanning installed apps"
 msgstr "Поиск установленных приложений"

@@ -7537,10 +7537,6 @@ msgstr "Arquivos"
 msgid "Loading applications…"
 msgstr "Carregando aplicativos…"
 
-#: src/toplevel/info.zig
-msgid "RediWM Settings"
-msgstr "Configurações do RediWM"
-
 #: src/start_menu/search.zig
 msgid "Scanning installed apps"
 msgstr "Buscando aplicativos instalados"
@@ -7559,385 +7555,330 @@ msgstr "Inglês"
 
 #: src/battery_popup.zig
 msgid "No power profile service is running."
-msgstr ""
+msgstr "Nenhum serviço de perfis de energia está em execução."
 
 #: src/battery_popup.zig
 msgid "Power profiles unavailable"
-msgstr ""
+msgstr "Perfis de energia indisponíveis"
 
 #: src/editor/app_search.zig
 msgid "Replace All"
-msgstr ""
+msgstr "Substituir tudo"
 
 #: src/editor/app_search.zig
 msgid "Replace with…"
-msgstr ""
+msgstr "Substituir por…"
 
 #: src/editor/app_search.zig
 msgid "Matches replaced: {count}"
-msgstr ""
+msgstr "Ocorrências substituídas: {count}"
 
 #: src/control_center/search_index.zig
 msgid "Disable while typing"
-msgstr ""
+msgstr "Desativar ao digitar"
 
 #: src/control_center/search_index.zig
 msgid "Left-handed mode"
-msgstr ""
+msgstr "Modo para canhotos"
 
 #: src/control_center/sections/input.zig
 msgid "No devices"
-msgstr ""
+msgstr "Nenhum dispositivo"
 
 #: src/control_center/sections/input.zig
 msgid "No pointer devices connected."
-msgstr ""
+msgstr "Nenhum dispositivo apontador conectado."
 
 #: src/control_center/sections/input.zig
 msgid "No unique device identity; settings are unavailable."
-msgstr ""
+msgstr "Sem identidade única do dispositivo; as configurações estão indisponíveis."
 
 #: src/control_center/search_index.zig
 msgid "Pointer device"
-msgstr ""
+msgstr "Dispositivo apontador"
 
 #: src/control_center/search_index.zig
 msgid "Pointer speed"
-msgstr ""
+msgstr "Velocidade do ponteiro"
 
 #: src/control_center/sections/input.zig
 msgid "Settings apply only to this device."
-msgstr ""
+msgstr "As configurações se aplicam somente a este dispositivo."
 
 #: src/control_center/search_index.zig
 msgid "Tap and drag"
-msgstr ""
+msgstr "Tocar e arrastar"
 
 #: src/control_center/sections/input.zig
 msgid "The device could not apply this setting."
-msgstr ""
+msgstr "O dispositivo não conseguiu aplicar esta configuração."
 
 #: src/control_center/sections/input.zig
 msgid "This setting is unavailable on the selected device."
-msgstr ""
+msgstr "Esta configuração não está disponível no dispositivo selecionado."
 
 #: src/control_center/search_index.zig
 msgid "keyboard touchpad trackpad"
-msgstr ""
+msgstr "teclado touchpad trackpad"
 
 #: src/control_center/search_index.zig
 msgid "mouse buttons swap primary"
-msgstr ""
+msgstr "mouse botões trocar primário"
 
 #: src/control_center/search_index.zig
 msgid "mouse touchpad trackpad acceleration sensitivity"
-msgstr ""
+msgstr "mouse touchpad trackpad aceleração sensibilidade"
 
 #: src/control_center/search_index.zig
 msgid "mouse touchpad trackpad select"
-msgstr ""
+msgstr "mouse touchpad trackpad selecionar"
 
 #: src/control_center/sections/input.zig
 msgid "Could not reset or restore the previous settings."
-msgstr ""
+msgstr "Não foi possível redefinir nem restaurar as configurações anteriores."
 
 #: src/control_center/sections/input.zig
 msgid "Could not reset. The previous settings were restored."
-msgstr ""
+msgstr "Não foi possível redefinir. As configurações anteriores foram restauradas."
 
 #: src/control_center/sections/input.zig
 msgid "Could not save or restore the previous settings."
-msgstr ""
+msgstr "Não foi possível salvar nem restaurar as configurações anteriores."
 
 #: src/control_center/sections/input.zig
 msgid "Could not save. The previous settings were restored."
-msgstr ""
+msgstr "Não foi possível salvar. As configurações anteriores foram restauradas."
 
 #: src/control_center/search_index.zig
 msgid "Reset pointer settings"
-msgstr ""
+msgstr "Redefinir configurações do ponteiro"
 
 #: src/control_center/sections/input.zig
 msgid "Reset to defaults"
-msgstr ""
+msgstr "Restaurar padrões"
 
 #: src/control_center/search_index.zig
 msgid "mouse touchpad trackball default custom inherit"
-msgstr ""
+msgstr "mouse touchpad trackball padrão personalizado herdar"
 
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "A file already exists at that location. Choose another name."
 msgstr "Já existe um arquivo nesse local. Escolha outro nome."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "An empty passphrase leaves the private key unencrypted."
 msgstr "Uma frase secreta vazia deixa a chave privada sem criptografia."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Back to SSH keys"
 msgstr "Voltar às chaves SSH"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Change passphrase"
 msgstr "Alterar frase secreta"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Change passphrase…"
 msgstr "Alterar frase secreta…"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Comment"
 msgstr "Comentário"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Confirm passphrase"
 msgstr "Confirmar frase secreta"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Copy public key"
 msgstr "Copiar chave pública"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Could not load SSH keys."
-msgstr "Não foi possível iniciar o auxiliar de chaves."
+msgstr "Não foi possível carregar as chaves SSH."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Could not start the key operation."
 msgstr "Não foi possível iniciar a operação da chave."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Current passphrase"
 msgstr "Frase secreta atual"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Edit comment…"
 msgstr "Editar comentário…"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Edit label…"
 msgstr "Editar rótulo…"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Enter a filename without slashes or a leading dot."
 msgstr "Digite um nome de arquivo sem barras nem ponto inicial."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Filename in ~/.ssh"
 msgstr "Nome do arquivo em ~/.ssh"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Fix permissions"
 msgstr "Corrigir permissões"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Generate key"
 msgstr "Gerar chave"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Install OpenSSH to generate or change keys."
 msgstr "Instale o OpenSSH para gerar ou alterar chaves."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Install gio to move keys to Trash."
 msgstr "Instale o gio para mover chaves para a lixeira."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Keys & Certificates"
 msgstr "Chaves e certificados"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Label"
 msgstr "Rótulo"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Labels apply to every copy of this public fingerprint."
 msgstr "Os rótulos se aplicam a todas as cópias desta impressão digital pública."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Manage the current user's keys in ~/.ssh."
 msgstr "Gerencie as chaves do usuário atual em ~/.ssh."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Missing .pub file"
 msgstr "Arquivo .pub ausente"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Move this key to Trash?"
 msgstr "Mover esta chave para a lixeira?"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Move to Trash…"
 msgstr "Mover para a lixeira…"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "New Ed25519 key"
 msgstr "Nova chave Ed25519"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "New SSH key"
 msgstr "Nova chave SSH"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "New key…"
 msgstr "Nova chave…"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "New passphrase"
 msgstr "Nova frase secreta"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "New passphrase (optional)"
 msgstr "Nova frase secreta (opcional)"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "No passphrase"
 msgstr "Sem frase secreta"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "No supported SSH keys found."
 msgstr "Nenhuma chave SSH compatível encontrada."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Passphrase protected"
 msgstr "Protegida por frase secreta"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Public file does not match"
 msgstr "O arquivo público não corresponde"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Public key copied."
 msgstr "Chave pública copiada."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Public key only"
 msgstr "Somente chave pública"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Recreate missing .pub file"
 msgstr "Recriar arquivo .pub ausente"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "SSH keys"
 msgstr "Chaves SSH"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Some files were skipped: unsupported, unreadable, too large or unsafe to open."
 msgstr "Alguns arquivos foram ignorados: incompatíveis, ilegíveis, muito grandes ou inseguros para abrir."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "The .ssh directory is accessible to other users. Fix permissions from a key's details."
 msgstr "O diretório .ssh está acessível a outros usuários. Corrija as permissões nos detalhes de uma chave."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "The key changed since it was selected. Refresh and try again."
 msgstr "A chave mudou desde que foi selecionada. Atualize e tente novamente."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "The key could not be changed. Check the current passphrase."
 msgstr "Não foi possível alterar a chave. Verifique a frase secreta atual."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Could not load SSH keys. Refresh to try again."
-msgstr "O auxiliar de chaves falhou. Atualize para tentar novamente."
+msgstr "Não foi possível carregar as chaves SSH. Atualize para tentar novamente."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Loading SSH keys timed out. Refresh to try again."
 msgstr "O tempo do auxiliar de chaves se esgotou. Atualize para tentar novamente."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "The key operation could not be completed. Refresh and try again."
 msgstr "Não foi possível concluir a operação da chave. Atualize e tente novamente."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "The passphrases do not match. Enter them again."
 msgstr "As frases secretas não coincidem. Digite-as novamente."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "This location and its matching .pub file will move to Trash. Other copies stay where they are. References in SSH configuration and servers may still need this key."
 msgstr "Este local e seu arquivo .pub correspondente serão movidos para a lixeira. As outras cópias permanecerão onde estão. Referências na configuração SSH e nos servidores ainda podem precisar desta chave."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Unsafe permissions"
 msgstr "Permissões inseguras"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Use at most 512 bytes without line breaks or control characters."
 msgstr "Use no máximo 512 bytes sem quebras de linha nem caracteres de controle."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Weak algorithm or key size"
 msgstr "Algoritmo ou tamanho de chave fraco"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "Your SSH keys, public identities and passphrases."
 msgstr "Suas chaves SSH, identidades públicas e frases secretas."
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "copy public permissions label comment delete trash"
 msgstr "copiar pública permissões rótulo comentário excluir lixeira"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "generate ed25519 passphrase"
 msgstr "gerar ed25519 frase secreta"
 
 #. SSH settings draft; native review pending.
-#, fuzzy
 msgid "ssh security public private identity fingerprint passphrase"
 msgstr "ssh segurança pública privada identidade impressão digital frase secreta"
 
@@ -7946,115 +7887,92 @@ msgid "GPU"
 msgstr "GPU"
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "Centre the focused column"
 msgstr "Centralizar a coluna em foco"
 
 #: src/control_center/sections/shortcuts.zig
-#, fuzzy
 msgid "Consume or Expel Left"
 msgstr "Agrupar ou separar à esquerda"
 
 #: src/control_center/sections/shortcuts.zig
-#, fuzzy
 msgid "Consume or Expel Right"
 msgstr "Agrupar ou separar à direita"
 
 #: src/control_center/sections/shortcuts.zig
-#, fuzzy
 msgid "Cycle Column Width"
 msgstr "Alternar a largura da coluna"
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "Full width"
 msgstr "Largura total"
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "Half"
 msgstr "Metade"
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "New column width"
 msgstr "Largura das novas colunas"
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "New windows open as columns on a strip that scrolls. Super+arrows move along it; Super+W changes a column's width."
 msgstr "As novas janelas se abrem em colunas numa faixa com rolagem. Use Super+setas para percorrê-la e Super+W para mudar a largura de uma coluna."
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "One third"
 msgstr "Um terço"
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "Scrolling"
 msgstr "Rolagem"
 
 #: src/control_center/sections/shortcuts.zig
-#, fuzzy
 msgid "Scrolling: join the column to the left, or leave a shared column."
 msgstr "No modo de rolagem, agrupe a janela na coluna à esquerda ou separe-a de uma coluna compartilhada."
 
 #: src/control_center/sections/shortcuts.zig
-#, fuzzy
 msgid "Scrolling: join the column to the right, or leave a shared column."
 msgstr "No modo de rolagem, agrupe a janela na coluna à direita ou separe-a de uma coluna compartilhada."
 
 #: src/control_center/sections/shortcuts.zig
-#, fuzzy
 msgid "Scrolling: step the focused column through the preset widths."
 msgstr "No modo de rolagem, aplique a próxima largura predefinida à coluna em foco."
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "Super+W steps a column through the widths; Super+[ and Super+] move a window into the next column or out of its own."
 msgstr "Super+W alterna entre as larguras de coluna. Super+[ e Super+] movem uma janela para a coluna vizinha ou a separam em uma coluna própria."
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "Two thirds"
 msgstr "Dois terços"
 
 #: src/control_center/sections/desktop.zig
-#, fuzzy
 msgid "When wider than the screen"
 msgstr "Quando for mais larga que a tela"
 
 #: src/control_center/sections/display.zig
-#, fuzzy
 msgid "Horizontal"
 msgstr "Horizontal"
 
 #: src/control_center/sections/display.zig
-#, fuzzy
 msgid "Vertical"
 msgstr "Vertical"
 
 #: src/control_center/search_index.zig
 #: src/control_center/sections/display.zig
-#, fuzzy
 msgid "Scrolling direction"
 msgstr "Direção da rolagem"
 
 #: src/control_center/search_index.zig
-#, fuzzy
 msgid "scrolling strip columns rows vertical horizontal portrait"
 msgstr "scrolling strip columns rows vertical horizontal portrait rolagem faixa colunas linhas retrato"
 
-#, fuzzy
 msgid "Automatic folder sizes"
 msgstr "Tamanho automático das pastas"
 
-#, fuzzy
 msgid "Calculate sizes for visible folders on local drives. You can always calculate a folder's size manually."
 msgstr "Calcule o tamanho das pastas visíveis nas unidades locais. Você sempre pode calcular o tamanho de uma pasta manualmente."
 
-#, fuzzy
 msgid "files measure directory disk usage"
 msgstr "arquivos medir diretório uso do disco"
 

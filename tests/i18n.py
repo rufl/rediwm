@@ -115,7 +115,7 @@ def run():
                 ipc.action("open_control_center")
                 ui.wait_settled("control_center")
                 settings = next(w for w in ipc.get_windows() if w.get("app_id") == "rediwm-settings")
-                assert settings["title"] == "RediWM Settings"
+                assert settings["title"] == "Settings"
                 reload("qps")
                 ui.wait_settled("control_center")
                 updated = next(w for w in ipc.get_windows() if w["id"] == settings["id"])
@@ -124,7 +124,7 @@ def run():
                 reload("C")
                 ui.wait_settled("control_center")
                 updated = next(w for w in ipc.get_windows() if w["id"] == settings["id"])
-                assert updated["title"] == "RediWM Settings"
+                assert updated["title"] == "Settings"
                 ipc.close_window(settings["id"])
                 ui.wait_absent("control_center")
             print("PASS: explicit language precedence, desktop-name/cache reloads, live shell titles/placeholders, qps labels and measured bounds")

@@ -6533,10 +6533,6 @@ msgstr ""
 msgid "RediWM Files (built-in)"
 msgstr ""
 
-#: src/toplevel/info.zig
-msgid "RediWM Settings"
-msgstr ""
-
 #: src/control_center/sections/appearance_sections.zig
 msgid "RediWM dock"
 msgstr ""
