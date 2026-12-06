@@ -1,0 +1,46 @@
+name: DINX release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to create (for example v0.3.0-dinx.1)
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  arch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    container:
+      image: docker.io/library/archlinux:latest
+    steps:
+      - name: Install git and tools
+        run: pacman -Syu --noconfirm git tar gzip sudo
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build Arch tarball
+        env:
+          REDIWM_REVISION: ${{ github.sha }}
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          mkdir -p "$GITHUB_WORKSPACE/out"
+          sh scripts/release-build.sh arch "$GITHUB_WORKSPACE/out"
+          cd out && sha256sum rediwm-*-x86_64.tar.gz > SHA256SUMS && cat SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rediwm-arch
+          path: out/rediwm-*-x86_64.tar.gz
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          pacman -S --noconfirm github-cli
+          gh release create "$TAG" out/rediwm-*-x86_64.tar.gz out/SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "RediWM $TAG (DINX)" --notes "DINX soft fork of upstream RediWM at commit $GITHUB_SHA."
