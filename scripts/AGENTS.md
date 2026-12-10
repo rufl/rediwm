@@ -29,9 +29,10 @@
   rebuilds everyone's private prefix). `rediwm`'s RUNPATH picks up the build
   prefix when linking; `release-build.sh` scrubs it with patchelf and
   `release-verify.sh` rejects any `/work/` path.
-* **CPU is `-Dcpu=x86_64_v2`.** Zig defaults to the build machine's CPU, which
-  would put illegal instructions into every user's binary. Releases are x86_64
-  only; other CPUs build from source.
+* **CPU is `-Dcpu=baseline`.** Zig defaults to the build machine's CPU, which
+  would put illegal instructions into every user's binary; x86_64_v2 already
+  SIGILLs on pre-SSE4.1 CPUs (AMD Bobcat). Releases are x86_64 only; other
+  CPUs build from source.
 * Checksums come from the same GitHub release as the tarballs, so they catch
   corruption, not a compromised release. Signing is not done yet.
 * **Programs to install come from the build's `programs` list**

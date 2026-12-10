@@ -56,14 +56,15 @@ log "Building the pinned wlroots"
 wlroots="$src/zig-out/wlroots"
 sh scripts/build-wlroots.sh "$wlroots"
 
-# Not the build machine's CPU, which is zig's default: x86_64_v2 (SSE4.2) runs on
-# anything from this decade, where a newer baseline could die with SIGILL.
+# Not the build machine's CPU, which is zig's default: the x86_64 baseline
+# (SSE2) runs everywhere, including pre-SSE4.1 CPUs (AMD Bobcat in the HP
+# dm1 has SSE4a only and dies with SIGILL on x86_64_v2 binaries).
 cores=$(nproc 2>/dev/null || echo 1)
 jobs=${ZIG_JOBS:-$((cores > 2 ? cores - 2 : 1))}
-log "Building RediWM (ReleaseSafe, x86_64_v2)"
+log "Building RediWM (ReleaseSafe, baseline)"
 release="$src/zig-out/release-safe"
 rm -rf -- "$release"
-sh scripts/with-wlroots.sh "$wlroots" zig build -Doptimize=ReleaseSafe -Dcpu=x86_64_v2 -j"$jobs" --prefix "$release" -Dwlroots-prefix="$wlroots"
+sh scripts/with-wlroots.sh "$wlroots" zig build -Doptimize=ReleaseSafe -Dcpu=baseline -j"$jobs" --prefix "$release" -Dwlroots-prefix="$wlroots"
 
 # Linking the private wlroots left its build-machine prefix in rediwm's RUNPATH
 # (after $ORIGIN/../lib/rediwm, which is all an installed copy needs). A path
